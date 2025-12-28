@@ -1,14 +1,45 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Complaint Registration</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="container">
+        <h1>Hostel Complaint Registration</h1>
+        <form id="complaintForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="room">Room Number</label>
+            <input type="text" id="room" name="room" required>
+
+            <label for="hostel">Hostel</label>
+            <select id="hostel" name="hostel"> 
+                <option value="triveni">Triveni</option>
+                <option value="kaveri">Kaveri</option>
+                <option value="jamuna">Jamuna</option>
+            </select>
+
+            <label for="category">Complaint Category</label>
+            <select id="category" name="category">
+                <option value="electrical">Electrical</option>
+                <option value="water">Water</option>
+                <option value="civil">Civil</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description" rows="4" required></textarea>
+
+            <label for="photo">Upload Photo (Optional)</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+
+            <button type="submit">Submit Complaint</button>
+        </form>
+    </div>
+    <script src="main.js"></script>
 </body>
 </html>
